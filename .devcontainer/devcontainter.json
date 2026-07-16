@@ -1,0 +1,29 @@
+{
+    "name": "IOS-Multi-repository",
+
+    "image": "mcr.microsoft.com/devcontainers/universal:2",
+
+    "workspaceFolder": "/workspaces",
+
+    "customizations" : {
+        "codespaces": {
+            "repositories": {
+                "jxc2000-b/encore-ios": {
+                    "permissions": {
+                        "contents": "write"
+                    }
+                },
+                "jxc2000-b/Boilerplate": {
+                    "permissions": {
+                        "contents": "write"
+                    }
+                },
+                "jxc2000-b/xmeshnet": {
+                    "permissions": {
+                        "contents": "write"
+                    }
+                }
+            }
+        }
+    }
+}
